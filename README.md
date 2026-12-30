@@ -59,7 +59,6 @@ technologies alongside structured troubleshooting and documentation.
 | 08 | Inter-VLAN Routing | Complete |
 | 09 | Network Verification | Complete |
 | 10 | LACP EtherChannel | Complete |
-| 11 | Spanning Tree Protocol | In Progress |
 
 ## Network Topology
 <img width="1436" height="525" alt="image" src="https://github.com/user-attachments/assets/df7e917b-c8cd-49aa-b559-9db270840ee9" /> 
