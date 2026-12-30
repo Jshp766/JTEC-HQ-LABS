@@ -1,4 +1,4 @@
-# JTEC-HQ-LABS
+# JTEC-HQ-LABS                                                                            WORK IN PROGRESS
 Hands-on Cisco networking portfolio documenting enterprise network design,
 configuration, verification and troubleshooting using Cisco Packet Tracer.
 
